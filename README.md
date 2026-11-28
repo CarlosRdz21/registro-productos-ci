@@ -5,6 +5,7 @@ Aplicación web académica para registrar y administrar productos desde el naveg
 ## Funcionalidades
 
 - Registrar, listar, buscar, editar y eliminar productos.
+- Mostrar el total de productos registrados.
 - Validar los datos antes de guardarlos.
 - Conservar los productos en `localStorage`.
 - Ejecutar pruebas automatizadas antes de cada publicación.
@@ -49,6 +50,7 @@ El enlace esperado para este repositorio es `https://carlosrdz21.github.io/regis
 ## Liberaciones y actualización
 
 - **1.0.0**: primera publicación del sistema de registro.
+- **1.0.1**: agrega un contador dinámico de productos registrados.
 
 Al cambiar la versión, actualiza `VERSION` y el texto del pie de página. Cada cambio que se suba a `main` ejecutará las pruebas y, si pasan, publicará la versión actualizada.
 

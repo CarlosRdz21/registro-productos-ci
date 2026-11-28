@@ -69,7 +69,12 @@
           <div class="card border-0 shadow-sm">
             <div class="card-body">
               <div class="d-flex flex-column flex-sm-row justify-content-between gap-3 mb-3">
-                <h2 id="titulo-listado" class="h4 mb-0">Productos registrados</h2>
+                <div>
+                  <h2 id="titulo-listado" class="h4 mb-0">Productos registrados</h2>
+                  <p id="contador-productos" class="small text-secondary mb-0" aria-live="polite">
+                    0 productos registrados
+                  </p>
+                </div>
                 <label class="visually-hidden" for="busqueda">Buscar productos</label>
                 <input
                   id="busqueda"
@@ -103,7 +108,7 @@
     </main>
 
     <footer class="container py-3 text-center text-body-secondary">
-      <small>Sistema de registro de productos · Versión <span id="version-aplicacion">1.0.0</span></small>
+      <small>Sistema de registro de productos · Versión <span id="version-aplicacion">1.0.1</span></small>
     </footer>
 
     <script src="js/productos.js"></script>

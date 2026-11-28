@@ -11,6 +11,7 @@
   const campoBusqueda = document.querySelector('#busqueda');
   const lista = document.querySelector('#lista-productos');
   const listaVacia = document.querySelector('#lista-vacia');
+  const contadorProductos = document.querySelector('#contador-productos');
   const mensaje = document.querySelector('#mensaje');
   const tituloFormulario = document.querySelector('#titulo-formulario');
   const botonCancelar = document.querySelector('#cancelar-edicion');
@@ -49,6 +50,8 @@
 
   function renderizarProductos() {
     const resultados = Productos.buscarProductos(productos, campoBusqueda.value);
+    const total = productos.length;
+    contadorProductos.textContent = `${total} ${total === 1 ? 'producto registrado' : 'productos registrados'}`;
     lista.replaceChildren();
 
     resultados.forEach((producto) => {
