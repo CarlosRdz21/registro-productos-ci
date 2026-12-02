@@ -1,0 +1,80 @@
+{
+  "label": "after",
+  "timestamp": "2026-12-02T00:35:17.274Z",
+  "url": "https://carlosrdz21.github.io/registro-productos-ci/",
+  "viewport": "390x844",
+  "cache": "disabled",
+  "runs": [
+    {
+      "run": 1,
+      "status": 200,
+      "wallMs": 1341,
+      "requests": 6,
+      "failed": 0,
+      "transferBytes": 33969,
+      "ttfbMs": 633,
+      "domContentLoadedMs": 863,
+      "loadMs": 864,
+      "durationMs": 864
+    },
+    {
+      "run": 2,
+      "status": 200,
+      "wallMs": 1366,
+      "requests": 5,
+      "failed": 0,
+      "transferBytes": 28572,
+      "ttfbMs": 373,
+      "domContentLoadedMs": 883,
+      "loadMs": 884,
+      "durationMs": 884
+    },
+    {
+      "run": 3,
+      "status": 200,
+      "wallMs": 1928,
+      "requests": 5,
+      "failed": 0,
+      "transferBytes": 28581,
+      "ttfbMs": 609,
+      "domContentLoadedMs": 1446,
+      "loadMs": 1447,
+      "durationMs": 1447
+    },
+    {
+      "run": 4,
+      "status": 200,
+      "wallMs": 1303,
+      "requests": 5,
+      "failed": 0,
+      "transferBytes": 28583,
+      "ttfbMs": 368,
+      "domContentLoadedMs": 813,
+      "loadMs": 815,
+      "durationMs": 815
+    },
+    {
+      "run": 5,
+      "status": 200,
+      "wallMs": 1001,
+      "requests": 5,
+      "failed": 0,
+      "transferBytes": 28580,
+      "ttfbMs": 269,
+      "domContentLoadedMs": 521,
+      "loadMs": 523,
+      "durationMs": 523
+    }
+  ],
+  "median": {
+    "status": 200,
+    "wallMs": 1341,
+    "requests": 5,
+    "failed": 0,
+    "transferBytes": 28581,
+    "ttfbMs": 373,
+    "domContentLoadedMs": 863,
+    "loadMs": 864,
+    "durationMs": 864
+  }
+}
