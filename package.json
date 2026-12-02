@@ -4,7 +4,7 @@
   "private": true,
   "description": "Aplicación académica para practicar Git, GitHub y GitHub Actions.",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test tests/productos.test.js"
   },
   "engines": {
     "node": ">=20"

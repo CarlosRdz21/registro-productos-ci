@@ -1,0 +1,229 @@
+{
+  "timestamp": "2026-12-02T00:32:15.763Z",
+  "url": "https://carlosrdz21.github.io/registro-productos-ci/",
+  "total": 30,
+  "concurrency": 5,
+  "summary": {
+    "successes": 30,
+    "failures": 0,
+    "elapsedMs": 3246,
+    "requestsPerSecond": 9.24,
+    "averageMs": 521,
+    "p50Ms": 224,
+    "p95Ms": 1478,
+    "maxMs": 1555,
+    "transferredBytes": 152100
+  },
+  "measurements": [
+    {
+      "request": 1,
+      "status": 200,
+      "ok": true,
+      "durationMs": 1555,
+      "bytes": 5070
+    },
+    {
+      "request": 2,
+      "status": 200,
+      "ok": true,
+      "durationMs": 913,
+      "bytes": 5070
+    },
+    {
+      "request": 3,
+      "status": 200,
+      "ok": true,
+      "durationMs": 1478,
+      "bytes": 5070
+    },
+    {
+      "request": 4,
+      "status": 200,
+      "ok": true,
+      "durationMs": 1473,
+      "bytes": 5070
+    },
+    {
+      "request": 5,
+      "status": 200,
+      "ok": true,
+      "durationMs": 1474,
+      "bytes": 5070
+    },
+    {
+      "request": 6,
+      "status": 200,
+      "ok": true,
+      "durationMs": 568,
+      "bytes": 5070
+    },
+    {
+      "request": 7,
+      "status": 200,
+      "ok": true,
+      "durationMs": 854,
+      "bytes": 5070
+    },
+    {
+      "request": 8,
+      "status": 200,
+      "ok": true,
+      "durationMs": 853,
+      "bytes": 5070
+    },
+    {
+      "request": 9,
+      "status": 200,
+      "ok": true,
+      "durationMs": 844,
+      "bytes": 5070
+    },
+    {
+      "request": 10,
+      "status": 200,
+      "ok": true,
+      "durationMs": 841,
+      "bytes": 5070
+    },
+    {
+      "request": 11,
+      "status": 200,
+      "ok": true,
+      "durationMs": 849,
+      "bytes": 5070
+    },
+    {
+      "request": 12,
+      "status": 200,
+      "ok": true,
+      "durationMs": 224,
+      "bytes": 5070
+    },
+    {
+      "request": 13,
+      "status": 200,
+      "ok": true,
+      "durationMs": 222,
+      "bytes": 5070
+    },
+    {
+      "request": 14,
+      "status": 200,
+      "ok": true,
+      "durationMs": 217,
+      "bytes": 5070
+    },
+    {
+      "request": 15,
+      "status": 200,
+      "ok": true,
+      "durationMs": 216,
+      "bytes": 5070
+    },
+    {
+      "request": 16,
+      "status": 200,
+      "ok": true,
+      "durationMs": 214,
+      "bytes": 5070
+    },
+    {
+      "request": 17,
+      "status": 200,
+      "ok": true,
+      "durationMs": 147,
+      "bytes": 5070
+    },
+    {
+      "request": 18,
+      "status": 200,
+      "ok": true,
+      "durationMs": 148,
+      "bytes": 5070
+    },
+    {
+      "request": 19,
+      "status": 200,
+      "ok": true,
+      "durationMs": 147,
+      "bytes": 5070
+    },
+    {
+      "request": 20,
+      "status": 200,
+      "ok": true,
+      "durationMs": 144,
+      "bytes": 5070
+    },
+    {
+      "request": 21,
+      "status": 200,
+      "ok": true,
+      "durationMs": 144,
+      "bytes": 5070
+    },
+    {
+      "request": 22,
+      "status": 200,
+      "ok": true,
+      "durationMs": 182,
+      "bytes": 5070
+    },
+    {
+      "request": 23,
+      "status": 200,
+      "ok": true,
+      "durationMs": 182,
+      "bytes": 5070
+    },
+    {
+      "request": 24,
+      "status": 200,
+      "ok": true,
+      "durationMs": 181,
+      "bytes": 5070
+    },
+    {
+      "request": 25,
+      "status": 200,
+      "ok": true,
+      "durationMs": 178,
+      "bytes": 5070
+    },
+    {
+      "request": 26,
+      "status": 200,
+      "ok": true,
+      "durationMs": 179,
+      "bytes": 5070
+    },
+    {
+      "request": 27,
+      "status": 200,
+      "ok": true,
+      "durationMs": 300,
+      "bytes": 5070
+    },
+    {
+      "request": 28,
+      "status": 200,
+      "ok": true,
+      "durationMs": 299,
+      "bytes": 5070
+    },
+    {
+      "request": 29,
+      "status": 200,
+      "ok": true,
+      "durationMs": 299,
+      "bytes": 5070
+    },
+    {
+      "request": 30,
+      "status": 200,
+      "ok": true,
+      "durationMs": 298,
+      "bytes": 5070
+    }
+  ]
+}

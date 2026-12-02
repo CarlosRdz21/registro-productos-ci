@@ -1,0 +1,52 @@
+name: Monitoreo de disponibilidad
+
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/monitor.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verificar-sitio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Comprobar disponibilidad y contenido
+        shell: bash
+        run: |
+          set -euo pipefail
+          url='https://carlosrdz21.github.io/registro-productos-ci/'
+          body_file="${RUNNER_TEMP}/registro-productos.html"
+          metrics=$(curl \
+            --fail \
+            --silent \
+            --show-error \
+            --location \
+            --retry 3 \
+            --retry-delay 2 \
+            --output "${body_file}" \
+            --write-out '%{http_code}|%{time_total}|%{size_download}' \
+            "${url}")
+
+          IFS='|' read -r http_code response_seconds downloaded_bytes <<< "${metrics}"
+          grep --quiet 'Sistema de registro de productos' "${body_file}"
+
+          {
+            echo '## Resultado del monitoreo'
+            echo
+            echo "- URL: ${url}"
+            echo "- Código HTTP: ${http_code}"
+            echo "- Tiempo de respuesta: ${response_seconds} s"
+            echo "- Tamaño descargado: ${downloaded_bytes} bytes"
+            echo '- Contenido esperado: encontrado'
+          } >> "${GITHUB_STEP_SUMMARY}"
+
+          test "${http_code}" = '200'
