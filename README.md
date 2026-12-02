@@ -28,7 +28,7 @@ npm test
 
 ## Versiones
 
-La versión inicial de liberación es **1.0.0** y se registra en el archivo `VERSION` y en el pie de la aplicación. Para identificarla en Git se utiliza la etiqueta `v1.0.0`.
+La versión actual es **1.0.2** y se registra en `VERSION`, `package.json` y el pie de la aplicación.
 
 ## Integración continua
 
@@ -47,10 +47,17 @@ Configuración inicial en GitHub:
 
 El enlace esperado para este repositorio es `https://carlosrdz21.github.io/registro-productos-ci/`. Confirma que Pages termine la publicación antes de compartirlo.
 
+## Monitoreo y rendimiento
+
+El flujo `.github/workflows/monitor.yml` comprueba cada 30 minutos que el sitio responda con HTTP 200 y contenga el título esperado. También puede iniciarse manualmente desde GitHub Actions.
+
+La prueba reproducible `scripts/load-test.mjs` realiza solicitudes concurrentes con herramientas integradas de Node.js. Los resultados de rendimiento antes y después de la optimización se conservan en `docs/performance/`.
+
 ## Liberaciones y actualización
 
 - **1.0.0**: primera publicación del sistema de registro.
 - **1.0.1**: agrega un contador dinámico de productos registrados.
+- **1.0.2**: elimina JavaScript de Bootstrap que no se utilizaba y anticipa la conexión con su CDN.
 
 Al cambiar la versión, actualiza `VERSION` y el texto del pie de página. Cada cambio que se suba a `main` ejecutará las pruebas y, si pasan, publicará la versión actualizada.
 
@@ -60,10 +67,13 @@ Al cambiar la versión, actualiza `VERSION` y el texto del pie de página. Cada 
 registro-productos/
 ├── .github/workflows/ci.yml
 ├── .github/workflows/deploy.yml
+├── .github/workflows/monitor.yml
 ├── css/styles.css
 ├── js/productos.js
 ├── js/app.js
 ├── tests/productos.test.js
+├── scripts/load-test.mjs
+├── docs/performance/
 ├── index.html
 ├── package.json
 ├── package-lock.json
